@@ -2,41 +2,6 @@
  "user": "abhi9rai",
  "days": [
   {
-   "date": "2025-11-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-27",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-28",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-29",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-11-30",
    "level": 0,
    "count": 0
@@ -1854,12 +1819,17 @@
   {
    "date": "2026-11-28",
    "level": 1,
+   "count": 5
+  },
+  {
+   "date": "2026-11-29",
+   "level": 1,
    "count": 4
   }
  ],
- "total": 1104,
- "current_streak": 75,
- "longest_streak": 75,
+ "total": 1109,
+ "current_streak": 76,
+ "longest_streak": 76,
  "best_day": {
   "date": "2026-10-11",
   "level": 4,
